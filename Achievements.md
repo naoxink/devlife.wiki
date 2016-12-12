@@ -11,14 +11,14 @@
 * Rent your first floor
 * Rent your first building
 * Rent your first warehouse
+* Achieve the minimum pulse speed
+* Drop all your jobs
+* Unlock a parallel project
 
 # Upcoming achievements:
 * Buy your first ticket for the lottery
 * Spend 100¢ in the lottery
 * Win a partial in the lottery
 * Win the lottery
-* Achieve the minimum pulse speed
-* Drop all your jobs
-* Unlock a parallel project
 * Caffeine addict (Buy 500 coffees)
 * Taurine addict (Buy 500 energy drinks)
