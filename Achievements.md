@@ -22,3 +22,4 @@
 * Win the lottery
 * Caffeine addict (Buy 500 coffees)
 * Taurine addict (Buy 500 energy drinks)
+* Lottery addict (Buy 500 lottery tickets)
