@@ -1,10 +1,10 @@
 ## Basic Stats
-* Money
-* Money rate
-* Pulse speed
-* Computer Version
-* Jobs
-* Employees
+* [Money](#money)
+* [Money rate](#money_rate)
+* [Pulse speed](#pulse_speed)
+* [Computer Version](#computer_version)
+* [Jobs](jobs)
+* [Employees](employees)
 
 ***
 
