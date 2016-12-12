@@ -9,5 +9,5 @@ I hope you find what you are looking for. If not, [tell me](https://github.com/n
 * Hiring (soon)
 * Renting (soon)
 * Lottery (soon)
-* Achievements (soon)
+* [Achievements](https://github.com/naoxink/devlife/wiki/Achievements)
 * Meta (soon)
