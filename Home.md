@@ -1,6 +1,6 @@
 # Welcome to the devlife wiki!
 
-I hope you find what you are looking for :)
+I hope you find what you are looking for. If not, [tell me](https://github.com/naoxink/devlife/issues) :)
 
 # Main menu
 * [The Stats](https://github.com/naoxink/devlife/wiki/The-Stats)
