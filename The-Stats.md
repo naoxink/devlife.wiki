@@ -29,7 +29,7 @@ Each time you upgrade your computer:
 This is the number of jobs you have. At the beginning its recommended to get every job you can to raise your gains, later, when you have more incomings you can drop your jobs if you want.
 * You start with **1** job
 * You can have **4** jobs maximum
-* Each job has different salary (Actually in version `1.7.8` all jobs have 6¢)
+* Each job has different salary (Actually in version `1.8.0` all jobs have 6¢)
 * Job opportunities are totally random
 
 ### Employees
