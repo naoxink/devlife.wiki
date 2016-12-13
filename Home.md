@@ -7,7 +7,7 @@ I hope you find what you are looking for. If not, [tell me](https://github.com/n
 * [Shop](https://github.com/naoxink/devlife/wiki/The-Shop)
 * [Achievements](https://github.com/naoxink/devlife/wiki/Achievements)
 * [Intranet](https://github.com/naoxink/devlife/wiki/The-Intranet)
-* Improvements (soon)
+* [Improvements](https://github.com/naoxink/devlife/wiki/Improvements)
 * [Hiring](https://github.com/naoxink/devlife/wiki/Hiring)
 * Renting (soon)
 * Lottery (soon)
