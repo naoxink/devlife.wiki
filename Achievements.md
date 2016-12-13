@@ -14,8 +14,6 @@
 * Achieve the minimum pulse speed
 * Drop all your jobs
 * Unlock a parallel project
-
-# Upcoming achievements:
 * Buy your first ticket for the lottery
 * Spend 100¢ in the lottery
 * Win a partial in the lottery
@@ -23,3 +21,5 @@
 * Caffeine addict (Buy 500 coffees)
 * Taurine addict (Buy 500 energy drinks)
 * Lottery addict (Buy 500 lottery tickets)
+
+# Upcoming achievements:
