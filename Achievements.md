@@ -30,3 +30,4 @@
 |Make 10.000¢ with the command prompt|
 |Make 100.000¢ with the command prompt|
 |Make 1.000.000¢ with the command prompt|
+|You have to hack this achievement|
