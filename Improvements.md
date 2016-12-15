@@ -6,6 +6,7 @@
 |Upgrade intranet design|0¢|9 minutes|Sets the second version of the intranet skin|
 |Research a new computacional technology|5000¢|10 minutes|Increase the computer upgrade version up to 20|
 |Project managers independency|10000¢|30 minutes|Project Managers auto start projects|
+|Command Prompt|500¢|2 minutes|Creates a command prompt to earn more money|
 
 ## Upcoming improvements
 |Title|Cost|Investigation time|Effect|
