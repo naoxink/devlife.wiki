@@ -22,12 +22,12 @@
 |Caffeine addict (Buy 500 coffees)|
 |Taurine addict (Buy 500 energy drinks)|
 |Lottery addict (Buy 500 lottery tickets)|
-
-|Upcoming achievements|
-|---|
 |Command prompt addict (500 keys in the command prompt)|
 |Make 1.000¢ with the command prompt|
 |Make 10.000¢ with the command prompt|
 |Make 100.000¢ with the command prompt|
 |Make 1.000.000¢ with the command prompt|
 |You have to hack this achievement|
+
+|Upcoming achievements|
+|---|
