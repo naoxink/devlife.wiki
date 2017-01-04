@@ -16,7 +16,7 @@ This is how much money you have at the moment.
 This is the money your projects accumulate each [pulse](#pulse-speed).
 
 ### Pulse speed
-This is the speed (in miliseconds) between pulses during an active project. The lower pulse speed you have, more gains accumulate your project.
+This is the speed (in miliseconds) between pulses during an active project. The lower pulse speed you have, the more gains accumulate your project.
 * You start with **1000ms**
 * The minimum achievable is **1E-10ms**
 
