@@ -11,4 +11,4 @@
 ## Upcoming improvements
 |Title|Cost|Investigation time|Effect|
 |---|---|---|---|
-|Autosave on project complete|?¢|? minutes|Save your stats each time a project is completed|
+|Autosave on project complete|100.000¢|15 minutes|Save your stats each time a project is completed|
